@@ -5,13 +5,13 @@ if (session_status() === PHP_SESSION_NONE) {
     session_start();
 }
 
-// identifiant de la basse de donnée sur wampserveur 
+// identifiant de la basse de donnée  
 $dbHost = 'localhost';
 $dbName = 'cinephile';
 $dbUser = 'root';
-$dbPass = '';
+$dbPass = '1234';
 
-// Connexion PDO en UTF-8 (accents et caractères spéciaux)
+// Connexion PDO 
 try {
     $pdo = new PDO(
         "mysql:host={$dbHost};dbname={$dbName};charset=utf8mb4",
